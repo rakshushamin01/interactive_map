@@ -28,3 +28,6 @@ Explore: Use the zoom controls (+/-) to navigate through different continents.
 Search: Type the name of a country (e.g., "India", "Egypt", or "Iran") in the search field to auto-focus on that region.
 
 Learn: Click on a highlighted region to instantly view its cultural and geographical statistics in the interactive panel.
+
+
+
